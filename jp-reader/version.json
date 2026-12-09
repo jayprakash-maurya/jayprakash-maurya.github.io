@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
+  "versionCode": 9,
+  "versionName": "1.7.1",
   "url": "https://drive.usercontent.google.com/download?id=1W3Vii6NloHfc7451JfUvS-DDktXQmkx9",
-  "notes": "v1.7: naye tabs (Home, News, Notes, Books, Videos, More), naya icon, Videos tab mein YouTube channels, current affairs mein Gaurav Sir daily PDF aur dated khabrein."
+  "notes": "v1.7.1: quiz dropdowns TalkBack ke liye theek - ab checkbox jaisa nahi bolen."
 }
