@@ -1,0 +1,116 @@
+{
+ "packs": [
+  {
+   "id": "ssc-current-1",
+   "category": "ssc",
+   "subject": "current",
+   "count": 10,
+   "url": "https://jayprakash-maurya.github.io/jp-reader/quiz/ssc-current-1.json"
+  },
+  {
+   "id": "ssc-geography-1",
+   "category": "ssc",
+   "subject": "geography",
+   "count": 10,
+   "url": "https://jayprakash-maurya.github.io/jp-reader/quiz/ssc-geography-1.json"
+  },
+  {
+   "id": "ssc-gs-1",
+   "category": "ssc",
+   "subject": "gs",
+   "count": 10,
+   "url": "https://jayprakash-maurya.github.io/jp-reader/quiz/ssc-gs-1.json"
+  },
+  {
+   "id": "ssc-gs-gkhi-1",
+   "category": "ssc",
+   "subject": "gs",
+   "count": 50,
+   "url": "https://jayprakash-maurya.github.io/jp-reader/quiz/ssc-gs-gkhi-1.json"
+  },
+  {
+   "id": "ssc-gs-gkhi-2",
+   "category": "ssc",
+   "subject": "gs",
+   "count": 50,
+   "url": "https://jayprakash-maurya.github.io/jp-reader/quiz/ssc-gs-gkhi-2.json"
+  },
+  {
+   "id": "ssc-gs-gkhi-3",
+   "category": "ssc",
+   "subject": "gs",
+   "count": 50,
+   "url": "https://jayprakash-maurya.github.io/jp-reader/quiz/ssc-gs-gkhi-3.json"
+  },
+  {
+   "id": "ssc-gs-gkhi-4",
+   "category": "ssc",
+   "subject": "gs",
+   "count": 49,
+   "url": "https://jayprakash-maurya.github.io/jp-reader/quiz/ssc-gs-gkhi-4.json"
+  },
+  {
+   "id": "ssc-hindi-1",
+   "category": "ssc",
+   "subject": "hindi",
+   "count": 10,
+   "url": "https://jayprakash-maurya.github.io/jp-reader/quiz/ssc-hindi-1.json"
+  },
+  {
+   "id": "ssc-history-1",
+   "category": "ssc",
+   "subject": "history",
+   "count": 10,
+   "url": "https://jayprakash-maurya.github.io/jp-reader/quiz/ssc-history-1.json"
+  },
+  {
+   "id": "ssc-science-1",
+   "category": "ssc",
+   "subject": "science",
+   "count": 10,
+   "url": "https://jayprakash-maurya.github.io/jp-reader/quiz/ssc-science-1.json"
+  },
+  {
+   "id": "upsc-current-1",
+   "category": "upsc",
+   "subject": "current",
+   "count": 10,
+   "url": "https://jayprakash-maurya.github.io/jp-reader/quiz/upsc-current-1.json"
+  },
+  {
+   "id": "upsc-geography-1",
+   "category": "upsc",
+   "subject": "geography",
+   "count": 10,
+   "url": "https://jayprakash-maurya.github.io/jp-reader/quiz/upsc-geography-1.json"
+  },
+  {
+   "id": "upsc-gs-1",
+   "category": "upsc",
+   "subject": "gs",
+   "count": 10,
+   "url": "https://jayprakash-maurya.github.io/jp-reader/quiz/upsc-gs-1.json"
+  },
+  {
+   "id": "upsc-hindi-1",
+   "category": "upsc",
+   "subject": "hindi",
+   "count": 10,
+   "url": "https://jayprakash-maurya.github.io/jp-reader/quiz/upsc-hindi-1.json"
+  },
+  {
+   "id": "upsc-history-1",
+   "category": "upsc",
+   "subject": "history",
+   "count": 10,
+   "url": "https://jayprakash-maurya.github.io/jp-reader/quiz/upsc-history-1.json"
+  },
+  {
+   "id": "upsc-science-1",
+   "category": "upsc",
+   "subject": "science",
+   "count": 10,
+   "url": "https://jayprakash-maurya.github.io/jp-reader/quiz/upsc-science-1.json"
+  }
+ ]
+}
