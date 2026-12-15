@@ -27,3 +27,29 @@ footer{text-align:center;padding:1.5rem;color:#333;border-top:2px solid var(--li
 
 /* privacy-friendly visit count (hits.sh): no cookies, no personal data */
 footer::after{content:"";display:block;width:1px;height:1px;background:url("https://hits.sh/jayprakash-maurya.github.io/site.svg?label=") no-repeat}
+
+/* अतिथि पुस्तिका */
+.field{margin:1.3rem 0}
+.field label{display:block;font-weight:700;margin-bottom:.4rem;font-size:1.15rem}
+.field input,.field textarea{width:100%;font-family:inherit;font-size:1.15rem;line-height:1.6;color:var(--ink);background:#fff;border:2px solid #6b5b3e;border-radius:8px;padding:.7rem .8rem}
+.field textarea{resize:vertical}
+.field input:focus,.field textarea:focus{outline:3px solid #000;outline-offset:2px;border-color:#000}
+.hint{margin:.4rem 0 0;font-size:1rem;color:#3a3a3a}
+#gb-send{font-family:inherit;font-size:1.2rem;font-weight:700;background:var(--accent);color:#fff;border:2px solid var(--accent);border-radius:10px;padding:.85rem 2rem;cursor:pointer}
+#gb-send:hover{background:#6d2205}
+#gb-send:disabled{background:#7a6a58;border-color:#7a6a58}
+.status{margin:1rem 0 0;font-weight:700;font-size:1.1rem}
+.status:empty{margin:0}
+.guest-list{list-style:none;padding:0;margin:1rem 0 0}
+.guest-list li{border:1px solid var(--line);border-radius:10px;padding:.9rem 1.1rem;margin:.9rem 0;background:#fff}
+.guest-list .g-name{display:block;font-weight:700;font-size:1.15rem}
+.guest-list .g-date{display:block;font-size:1rem;color:#3a3a3a;margin:.15rem 0 .5rem}
+.guest-list .g-text{margin:0}
+.guest-list .gb-empty{border-style:dashed;color:#3a3a3a}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.req{font-weight:400}
+.err{color:#8a2b06;font-weight:700;margin:.35rem 0 0}
+.guest-list .g-name{margin:0}
+.guest-list .g-date{margin:.15rem 0 .5rem}
+.guest-list .g-text{margin:0}
+.field input[aria-invalid="true"],.field textarea[aria-invalid="true"]{border-color:#8a2b06;border-width:3px}
