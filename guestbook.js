@@ -1,13 +1,13 @@
-/* अतिथि पुस्तिका — फ़ॉर्म को बिना पेज बदले भेजना और स्क्रीन रीडर के लिए गलतियाँ बताना।
-   जावास्क्रिप्ट बंद हो तो फ़ॉर्म सीधे FormSubmit पर जाता है, इसलिए हर हाल में काम करता है। */
+/* अतिथि पुस्तिका — जाँच (validation) और स्क्रीन रीडर के लिए गलतियाँ बताना।
+   फ़ॉर्म खुद FormSubmit पर जाता है (कोई अजाक्स नहीं), इसलिए जावास्क्रिप्ट बंद होने पर भी
+   बात पहुँचती है। भेजने के बाद FormSubmit वापस guestbook.html?sent=1 पर लौटा देता है। */
 (function () {
   var form = document.getElementById('gb-form');
-  if (!form || !window.fetch || !window.FormData) return;
+  if (!form) return;
 
   var status = document.getElementById('gb-status');
   var errorBox = document.getElementById('gb-error');
   var button = document.getElementById('gb-send');
-  var endpoint = 'https://formsubmit.co/ajax/54f7e1fdec8f4a6a1babd225f38610fa';
 
   var fields = [
     {
@@ -89,12 +89,11 @@
   });
 
   form.addEventListener('submit', function (event) {
-    event.preventDefault();
     clearAll();
 
     var bad = check();
     if (bad.length) {
-      var first = bad[0];
+      event.preventDefault();
       if (errorBox) {
         errorBox.textContent = bad.length === 1
           ? 'एक जानकारी ठीक नहीं है। नीचे बताया गया है।'
@@ -102,43 +101,26 @@
         errorBox.hidden = false;
       }
       say('');
-      if (first.el) first.el.focus();
+      if (bad[0].el) bad[0].el.focus();
       return;
     }
 
-    var data = {};
-    new FormData(form).forEach(function (value, key) {
-      data[key] = value;
-    });
-
-    if (data._honey) {
-      form.reset();
-      say('धन्यवाद! आपकी बात भेज दी गई है। जाँच के बाद यह इस पेज पर दिखेगी।');
-      return;
-    }
-
-    button.disabled = true;
+    /* सब ठीक है: फ़ॉर्म अपने आप FormSubmit पर जाएगा, हम रोकते नहीं। */
     say('भेजा जा रहा है, कृपया रुकिए…');
-
-    fetch(endpoint, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-      body: JSON.stringify(data)
-    })
-      .then(function (response) { return response.json(); })
-      .then(function (result) {
-        if (result && String(result.success) === 'true') {
-          form.reset();
-          say('धन्यवाद! आपकी बात भेज दी गई है। जाँच के बाद यह इस पेज पर दिखेगी।');
-        } else {
-          say('क्षमा करें, बात नहीं भेजी जा सकी। कृपया दोबारा कोशिश करें, या मुझे WhatsApp पर संपर्क करें।');
-        }
-      })
-      .catch(function () {
-        say('क्षमा करें, बात नहीं भेजी जा सकी। कृपया दोबारा कोशिश करें, या मुझे WhatsApp पर संपर्क करें।');
-      })
-      .then(function () {
-        button.disabled = false;
-      });
+    if (button) button.disabled = true;
   });
+
+  /* भेजने के बाद वापस लौटने पर धन्यवाद दिखाएँ और वहीं फ़ोकस ले जाएँ। */
+  if (/(^|[?&])sent=1(&|$)/.test(window.location.search)) {
+    window.setTimeout(function () {
+      say('धन्यवाद! आपकी बात भेज दी गई है। जाँच के बाद यह इस पेज पर दिखेगी।');
+      if (status) {
+        status.setAttribute('tabindex', '-1');
+        status.focus();
+      }
+      if (window.history && window.history.replaceState) {
+        window.history.replaceState(null, '', window.location.pathname + window.location.hash);
+      }
+    }, 100);
+  }
 })();
