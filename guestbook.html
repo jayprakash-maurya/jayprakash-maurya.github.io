@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>अतिथि पुस्तिका | जयप्रकाश मौर्य</title>
-<meta name="description" content="जयप्रकाश मौर्य की वेबसाइट की अतिथि पुस्तिका। अपना नाम और अपनी बात छोड़ें। मोबाइल नंबर देना ज़रूरी नहीं, और वह कभी सार्वजनिक नहीं होता।">
+<meta name="description" content="जयप्रकाश मौर्य की वेबसाइट की अतिथि पुस्तिका। अपना नाम और अपनी बात छोड़ें।">
 <link rel="canonical" href="https://jayprakash-maurya.github.io/guestbook.html">
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="website">
 <meta property="og:title" content="अतिथि पुस्तिका | जयप्रकाश मौर्य">
-<meta property="og:description" content="अपना नाम और अपनी बात छोड़ें। मोबाइल नंबर देना ज़रूरी नहीं, और वह कभी सार्वजनिक नहीं होता।">
+<meta property="og:description" content="अपना नाम और अपनी बात छोड़ें।">
 <meta property="og:url" content="https://jayprakash-maurya.github.io/guestbook.html">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -20,51 +20,55 @@
 <p>जयप्रकाश मौर्य (Jay Prakash Maurya)</p>
 </header>
 <nav aria-label="पेज के भाग">
-<a href="index.html">होम</a><a href="blogs.html">ब्लॉग</a><a href="playlists.html">प्लेलिस्ट</a><a href="guestbook.html">अतिथि पुस्तिका</a><a href="https://youtube.com/@blindeducationworld">YouTube</a>
+<a href="index.html">होम</a><a href="blogs.html">ब्लॉग</a><a href="playlists.html">प्लेलिस्ट</a><a href="guestbook.html" aria-current="page">अतिथि पुस्तिका</a><a href="https://youtube.com/@blindeducationworld">YouTube</a>
 </nav>
 <main id="main">
 
 <section id="likhen" aria-labelledby="h-likhen">
 <h2 id="h-likhen">अपनी बात छोड़ें</h2>
-<p>अगर आपने मेरी वेबसाइट, मेरे ब्लॉग या मेरे यूट्यूब चैनल से कुछ सीखा है, या आप मुझसे कुछ कहना चाहते हैं, तो यहाँ अपना नाम और अपनी बात लिखकर छोड़ सकते हैं। आपकी बात इस पेज पर सबको दिखेगी।</p>
-<p>मोबाइल नंबर देना ज़रूरी नहीं है। अगर आप नंबर देंगे, तो वह सिर्फ़ मुझ तक पहुँचेगा। वह इस वेबसाइट पर कभी नहीं दिखेगा और किसी और को नहीं मिलेगा।</p>
+<p>अगर आपने मेरी वेबसाइट, मेरे ब्लॉग या मेरे यूट्यूब चैनल से कुछ सीखा है, या आप मुझसे कुछ कहना चाहते हैं, तो यहाँ अपना नाम और अपनी बात लिखकर छोड़ सकते हैं। आपकी बात जाँच के बाद इस पेज पर सबको दिखेगी।</p>
 
-<form id="gb-form" action="https://formsubmit.co/54f7e1fdec8f4a6a1babd225f38610fa" method="POST">
+<form id="gb-form" action="https://formsubmit.co/54f7e1fdec8f4a6a1babd225f38610fa" method="POST" novalidate>
 <input type="hidden" name="_subject" value="अतिथि पुस्तिका: नई बात">
 <input type="hidden" name="_captcha" value="false">
 <input type="hidden" name="_template" value="table">
 <input type="hidden" name="_next" value="https://jayprakash-maurya.github.io/guestbook.html">
 
 <div class="field">
-<label for="gb-name">आपका नाम (ज़रूरी)</label>
-<input id="gb-name" name="name" type="text" required maxlength="60" autocomplete="name" aria-describedby="gb-name-hint">
+<label for="gb-name">आपका नाम <span class="req">(ज़रूरी)</span></label>
+<input id="gb-name" name="name" type="text" required maxlength="60" autocomplete="name" aria-describedby="gb-name-hint gb-name-err">
 <p class="hint" id="gb-name-hint">जैसे आप चाहें वैसे लिखें।</p>
+<p class="err" id="gb-name-err" hidden></p>
 </div>
 
 <div class="field">
-<label for="gb-comment">आपकी बात (ज़रूरी)</label>
-<textarea id="gb-comment" name="comment" rows="5" required maxlength="800" aria-describedby="gb-comment-hint"></textarea>
+<label for="gb-comment">आपकी बात <span class="req">(ज़रूरी)</span></label>
+<textarea id="gb-comment" name="comment" rows="6" required maxlength="800" aria-describedby="gb-comment-hint gb-comment-err"></textarea>
 <p class="hint" id="gb-comment-hint">आठ सौ अक्षर तक। यह बात पेज पर सबको दिखेगी।</p>
+<p class="err" id="gb-comment-err" hidden></p>
 </div>
 
 <div class="field">
 <label for="gb-phone">मोबाइल नंबर (ज़रूरी नहीं)</label>
-<input id="gb-phone" name="phone" type="tel" inputmode="tel" maxlength="20" autocomplete="tel" aria-describedby="gb-phone-hint">
-<p class="hint" id="gb-phone-hint">यह नंबर सिर्फ़ जयप्रकाश जी को दिखेगा। वेबसाइट पर कभी नहीं छपेगा।</p>
+<input id="gb-phone" name="phone" type="tel" inputmode="tel" maxlength="20" autocomplete="tel" aria-describedby="gb-phone-hint gb-phone-hint-hi gb-phone-err">
+<p class="hint" id="gb-phone-hint" lang="en">This number is sent through a form service (<span lang="en">FormSubmit</span>) and is not stored privately. It never appears on this page.</p>
+<p class="hint" id="gb-phone-hint-hi">यह नंबर FormSubmit नाम की फ़ॉर्म सर्विस से भेजा जाता है, इसलिए यह सिर्फ़ मेरे पास नहीं रहता। यह इस पेज पर कभी नहीं छपेगा।</p>
+<p class="err" id="gb-phone-err" hidden></p>
 </div>
 
-<div hidden>
+<div hidden aria-hidden="true">
 <label for="gb-honey">इस खाने को खाली छोड़ें</label>
 <input id="gb-honey" name="_honey" type="text" tabindex="-1" autocomplete="off">
 </div>
 
 <p><button type="submit" id="gb-send">भेजें</button></p>
 <p class="status" id="gb-status" role="status" aria-live="polite"></p>
+<p class="status err" id="gb-error" role="alert" hidden></p>
 </form>
 
 <h3>आपकी जानकारी का ख़याल</h3>
 <ul>
-<li>आपका मोबाइल नंबर वेबसाइट पर नहीं छपता। वह सिर्फ़ मुझे मेरे ईमेल में मिलता है।</li>
+<li>मोबाइल नंबर देना ज़रूरी नहीं है। वह इस पेज पर नहीं छपता, लेकिन <span lang="en">FormSubmit</span> फ़ॉर्म सर्विस से होकर मेरे ईमेल तक पहुँचता है, इसलिए वह सिर्फ़ मेरे पास नहीं रहता।</li>
 <li>आपकी बात जाँच के बाद इस पेज पर जोड़ी जाती है, इसलिए भेजने के तुरंत बाद नहीं दिख सकती।</li>
 <li>कोई भी गलत, अशिष्ट या विज्ञापन वाली बात यहाँ नहीं जोड़ी जाएगी।</li>
 </ul>
@@ -72,9 +76,17 @@
 
 <section id="suchi" aria-labelledby="h-suchi">
 <h2 id="h-suchi">अब तक छोड़ी गई बातें</h2>
+<p class="note">ये बातें एक-एक करके जाँच के बाद जोड़ी जाती हैं, इसलिए भेजने के तुरंत बाद यहाँ नहीं दिखेंगी।</p>
 <ul class="guest-list" id="gb-list">
 <li class="gb-empty">अभी तक कोई बात नहीं छोड़ी गई है। आप पहले व्यक्ति बन सकते हैं।</li>
 </ul>
+<!-- नई बात जोड़ने का ढाँचा (जाँच के बाद, सूची में सबसे ऊपर जोड़ें):
+<li>
+<p class="g-name">नाम</p>
+<p class="g-date"><time datetime="2026-12-15">15 दिसंबर 2026</time></p>
+<p class="g-text">बात</p>
+</li>
+-->
 </section>
 
 </main>
