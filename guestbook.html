@@ -32,7 +32,7 @@
 <input type="hidden" name="_subject" value="अतिथि पुस्तिका: नई बात">
 <input type="hidden" name="_captcha" value="false">
 <input type="hidden" name="_template" value="table">
-<input type="hidden" name="_next" value="https://jayprakash-maurya.github.io/guestbook.html">
+<input type="hidden" name="_next" value="https://jayprakash-maurya.github.io/guestbook.html?sent=1">
 
 <div class="field">
 <label for="gb-name">आपका नाम <span class="req">(ज़रूरी)</span></label>
@@ -62,7 +62,8 @@
 </div>
 
 <p><button type="submit" id="gb-send">भेजें</button></p>
-<p class="status" id="gb-status" role="status" aria-live="polite"></p>
+<noscript><p class="note">भेजने के बाद आप इसी पेज पर लौट आएँगे। आपकी बात जाँच के बाद यहाँ जोड़ी जाएगी।</p></noscript>
+<p class="status" id="gb-status" role="status" aria-live="polite" tabindex="-1"></p>
 <p class="status err" id="gb-error" role="alert" hidden></p>
 </form>
 
